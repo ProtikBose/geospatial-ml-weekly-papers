@@ -1,6 +1,6 @@
 # Weekly Geospatial ML Papers
 
-**Search window:** 2026-11-24 to 2026-12-01
+**Search window:** 2026-12-01 to 2026-12-08
 
 **Sources:** arXiv and Semantic Scholar
 
@@ -12,159 +12,71 @@ Only papers from the selected top journals, conferences, or workshops are includ
 
 ## Top Papers
 
-### 1. VLA$^3$: Towards Native Spatial Super-Sensing in Vision Language Action Model
+### 1. Optimization and Transferability of city-wide Urban Tree Detection and Segmentation based on open VHR Remote Sensing Data
 
-**Authors:** Ziyang Liu, Jamie Tang, Yongyao Jiang, Tian Lan, Hongbin Xu, Yanzhao Yu, Sheng Chen, Peiyu He
+**Authors:** C. Rempfer, T. Leichtle, C. Beck, Andrea Sofía García de León, M. Wurm, J. Friesen, T. Ullmann, T. Kraus
 
-**Published:** 2026-11-30
+**Published:** 2026-12-03
 
-**Venue:** arXiv
-
-**Found via:** arXiv
-
-**My Score:** 59
-
-**Venue importance score included:** 0
-
-**arXiv ID:** 2611.40705v1
-
-**Paper link:** http://arxiv.org/abs/2611.40705v1
-
-**PDF link:** https://arxiv.org/pdf/2611.40705v1
-
-**Abstract:**
-
-Built upon remarkable advances in large language models (LLM) and vision-language models (VLM), vision-language-action (VLA) models have emerged as a central research paradigm, inheriting extensive visual-language knowledge to enhance robotic generalization. However, their reliance on pure 2D data inherently constrains spatial reasoning for the 3D physical world, leading to insufficient spatial understanding that hinders dexterous fine-grained manipulation in complex environments. Existing solutions (using raw 3D data, auxiliary geometric models, or text-based 3D reasoning data) remain constrained by data scarcity, architectural and feature misalignment, or limited transfer to real-world interaction. In this work, we present VLA$^3$, a minimally invasive VLA model that achieves native spatial supersensing. Departing from intricate architectural engineering with dedicated designs, we unlock the inherent geometric potential of a standard mixture-of-transformer VLA backbone via lightweight extensions: an understanding expert for unified multimodal perception and geometric reasoning, and an action expert for continuous robot manipulation. The model is jointly optimized under a unified single-stage multi-task paradigm with three complementary objectives: multimodal semantic understanding, metric-space dense geometric reconstruction, and continuous robotic action generation. Comprehensive experiments across three core dimensions validate the effectiveness of VLA$^3$: it obtains competitive dense reconstruction results compared to specialized geometric models, and delivers notable improvements in real-robot manipulation success rates over VLA baselines, while retaining strong general multimodal reasoning capabilities.
-
-**Why this may be relevant:**
-
-It connects to the use of LLMs for spatial reasoning, urban planning, or geospatial analysis. It may be useful for multimodal geospatial understanding using image-text models. It may help with cross-city, cross-region, or cross-sensor generalization.
-
----
-
-### 2. HyperGPT: Toward Hyperspectral Image Understanding via Multimodal Large Language Models
-
-**Authors:** Mingzhen Xu, Chunyao Wu, Liqing Yang, Dongchen Si, Di Wang, Haonan Guo, Bo Du
-
-**Published:** 2026-11-30
-
-**Venue:** arXiv
-
-**Found via:** arXiv
-
-**My Score:** 46
-
-**Venue importance score included:** 0
-
-**arXiv ID:** 2611.40521v1
-
-**Paper link:** http://arxiv.org/abs/2611.40521v1
-
-**PDF link:** https://arxiv.org/pdf/2611.40521v1
-
-**Abstract:**
-
-Multimodal large language models (MLLMs) have made substantial advances in visual understanding and natural language interaction, but they make limited use of the rich spectral information in hyperspectral imagery (HSI). Existing models cannot directly process HSI and typically rely on a three-channel input or a compressed spectral representation. Such adaptations weaken fine-grained spectral features and obscure their correspondence with spatial locations, thereby hindering accurate HSI interpretation. We introduce HyperGPT, an MLLM for HSI understanding, together with HyperInstruct (100,918 training QA pairs) and HyperBench (20,000 QA pairs). The dataset comprises 34 fine-grained task groups that assess models' abilities to interpret spectral characteristics, reason about scene semantics and spatial relationships, and infer material composition and abundance. HyperGPT treats HSIs as video data varying along the spectral-channel dimension. It models spectral variation and spatial structure through wavelength-aware spectral positional encoding, spectral-difference residual embeddings, and cross-spectral attention that preserves spatial correspondence. Experimental results show that HyperGPT outperforms existing general-purpose and remote sensing MLLMs on both HyperBench and public benchmarks. Code will be released at https://github.com/Azhenmiddleblock/HyperGPT.
-
-**Why this may be relevant:**
-
-It connects to the use of LLMs for spatial reasoning, urban planning, or geospatial analysis. It is directly related to remote sensing or Earth observation workflows.
-
----
-
-### 3. Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model
-
-**Authors:** Bruno Sánchez-Andrade Nuño, Soumya Ranjan Mohanty, D. Wiesmann, Mason Grimshaw, D. Hammer, Samuel J. Barrett, Konstantin Klemmer, A. Cohn
-
-**Published:** 2026-11-26
+**Venue:** The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences
 
 **Found via:** Semantic Scholar
 
-**My Score:** 43
+**My Score:** 98
+
+**Venue importance score included:** 10
+
+**Semantic Scholar citations:** 1
+
+**DOI:** 10.5194/isprs-archives-l-m-1-2026-469-2026
+
+**Paper link:** https://www.semanticscholar.org/paper/597f2db29ea9329f80fc95030d309938a746d5ce
+
+**PDF link:** https://isprs-archives.copernicus.org/articles/L-M-1-2026/469/2026/isprs-archives-L-M-1-2026-469-2026.pdf
+
+**Abstract:**
+
+Accurate and area-wide knowledge of urban tree populations is critical for climate change adaptation and urban climate modelling, yet comprehensive datasets are often unavailable. This study demonstrates a city-wide approach using freely available very high-resolution (VHR) remote sensing data to detect urban trees and delineate their crowns for a complete inventory.The approach combines individual tree detection (via Local Maximum filtering) and crown segmentation (using Marker-Controlled Watershed Segmentation) for two pilot cities in Germany: Augsburg (primary) and Wuerzburg (transferability test). Hyperparameters for the creation of a canopy height model (CHM; pre-processing) and the Local Maximum filter were optimized via grid search in two representative areas—a park and a street network—and validated against official tree cadastres. To overcome artifacts in the delineation of tree crowns towering building roofs, an additional input dataset – open available airborne LiDAR point clouds are added to the workflow to refine the local maxima searches.In Augsburg, tree detection with optimized hyperparameters achieved an F1-Score of 0.77 in both test areas (compared to 0.28 for parks and no detections for streets with default settings). Applying the optimized workflow without further adjustments to Wuerzburg yielded similar results: 0.80/0.82 for parks/streets F1-Score (optimized parameters) compared to 0.46 (default settings) for parks and 0.35 for the street area. The findings confirm the method’s transferability to other cities with comparable data availability, offering a scalable, low-cost solution for providing a geoinformation layer to support urban climate resilience planning.
+
+**Why this may be relevant:**
+
+It appears in one of the selected top journals, conferences, or workshops. It is directly related to remote sensing or Earth observation workflows. It may be useful for LiDAR-based tree inventory, urban structure mapping, or 3D geospatial analysis. It connects to urban tree detection, canopy mapping, or vegetation analysis. It is relevant to urban climate and heat-resilience research.
+
+---
+
+### 2. HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation
+
+**Authors:** Jin Sun, Xue Wang, Chao Niu, Ren-Jie Ji, Xi-Kang Yue, Jing-Yi Feng, Yu-Qing Pan, Kun Tan
+
+**Published:** 2026-12-02
+
+**Found via:** Semantic Scholar
+
+**My Score:** 55
 
 **Venue importance score included:** 0
 
 **Semantic Scholar citations:** 0
 
-**arXiv ID:** 2611.35966
+**arXiv ID:** 2612.03257
 
-**Paper link:** https://www.semanticscholar.org/paper/4b45b1c7bcceee98348dcf984479eb329db33edc
-
-**Abstract:**
-
-Earth observation imagery serves environmental, climate, and humanitarian work at global scale, but turning it into actionable insights often takes specialist pipelines and large amounts of compute. Foundation models aim to provide one reusable backbone generalizing across tasks. Clay v1.5 is an open (Apache-2.0), 311M-parameter ViT-L/8 masked autoencoder for Earth observation. It is conditioned on band wavelengths and ground sample distance (GSD), so one frozen checkpoint embeds optical and SAR band combinations across resolutions. It was pretrained on 72.1M 256x256 pixel chips from seven public collections (LINZ, NAIP, Sentinel-1/2, Landsat 8/9 L1 and L2, and MODIS). The Clay project released it in November 2024 without a technical report until this one. We document the released model and its two-stage training. We evaluate the model on 43 benchmarks (0.1-300 m GSD, 2-21 bands). We take classification scores from an independent leaderboard, run Clay v1.5's segmentation through the same harness, and run the tasks the leaderboard does not cover ourselves. General RGB backbones lead on RGB scenes. Multi-temporal Sentinel models lead on seasonal crop, land-cover, and tree-genus tasks, where Clay is weakest. Clay's median score on the leaderboard's 15 classification datasets is 98% of the best model, and its median over all 43 benchmarks is 94%. With a frozen linear probe, it leads two 0.1-1 m segmentation tasks, where models with multi-scale decoders score higher. We close with four lessons from two years of use, on decoders, readout and cross-sensor alignment, dimensionality reduction, and probe choice.
-
-**Why this may be relevant:**
-
-It may help track foundation-model directions for Earth observation or geospatial AI. It is directly related to remote sensing or Earth observation workflows. It connects to urban tree detection, canopy mapping, or vegetation analysis.
-
----
-
-### 4. SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing
-
-**Authors:** Jian Song, Hongruixuan Chen, Hao Zheng, Pengyu Dai, Yafei Ou, Yuzeng Chen, Songxiao Yang, Junjue Wang
-
-**Published:** 2026-11-30
-
-**Venue:** arXiv
-
-**Found via:** arXiv
-
-**My Score:** 36
-
-**Venue importance score included:** 0
-
-**arXiv ID:** 2611.40899v1
-
-**Paper link:** http://arxiv.org/abs/2611.40899v1
-
-**PDF link:** https://arxiv.org/pdf/2611.40899v1
+**Paper link:** https://www.semanticscholar.org/paper/2c4f3c754484b2999e6188625ff97b93b2d58110
 
 **Abstract:**
 
-Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determined by 3D structure, acquisition geometry, and microwave scattering: optical-to-SAR translation typically models none of these explicitly, and many physics-based simulators focus on isolated targets or predefined scenes. We present SynSAR, a scene-scale physics-based SAR simulator for generating deep-learning training data. It builds procedural 3D worlds, square synthetic scenes of terrain, buildings, roads, and vegetation, and forms X-band SAR images through GPU ray tracing, explicit coherent multi-bounce returns, statistical sub-resolution scattering, and band-limited image formation. It agrees with analytic and statistical references for layover, radar cross sections, and speckle. Each world provides paired optical imagery, land cover maps, height, and validity-aware dense SAR-optical correspondences. Our dataset comprises 11,847 worlds of 154 x 154 m for land cover mapping and height estimation and 198 of 512 x 512 m for registration, with typical resolutions of 0.25-1.4 m. Trained only on SynSAR and tested on real benchmarks, five SAR-optical matchers outperform their counterparts trained on co-registered real pairs by at least 3.5 points in success rate within 10 pixels, and height models outperform cross-city real-trained baselines by 0.74-1.32 m in MAE. Adding SynSAR to limited real supervision improves all three tasks. Controlled experiments reveal how imaging mechanisms affect each task, and digital twins show that SynSAR, unlike a translation baseline, follows the real acquisition geometry. We will release the synthetic dataset and the training and evaluation code.
+Earth observation (EO) data span multiple modalities and exhibit substantial heterogeneity in spatial resolution, spectral characteristics, and temporal coverage, making it challenging for existing foundation models to capture both shared cross-modal patterns and modality-specific characteristics. To address this challenge, this work introduces HeteroST-100M, a large-scale spatiotemporal pretraining dataset comprising approximately 100 million image patches. It integrates spatially aligned observations from eight distinct EO data sources across seven spatial resolution levels, ranging from 0.5 to 30 m, with diverse temporal sampling patterns and product types. Building on this dataset, HeteroMix is proposed as a metadata-conditioned mixture-of-experts framework that leverages physical observation descriptors to dynamically adapt tokenization and expert routing within a shared encoder. This design facilitates cross-modal knowledge sharing while preserving modality-specific characteristics. We pretrain HeteroMix with multimodal masked reconstruction, enabling its unified Transformer encoder to learn sensor-agnostic representations that generalize to both seen and unseen sensor configurations. Experiments on PANGAEA show that HeteroMix outperforms larger state-of-the-art models while requiring substantially fewer computational resources. The dataset, pre-trained model weights, and code are available at https://github.com/jinsun1999/HeteroMix.
 
 **Why this may be relevant:**
 
-It is directly related to remote sensing or Earth observation workflows. It connects to urban tree detection, canopy mapping, or vegetation analysis.
+It may help track foundation-model directions for Earth observation or geospatial AI. It is directly related to remote sensing or Earth observation workflows.
 
 ---
 
-### 5. TellusLoom: Weaving Knowledge into Synthetic Worlds for Dense Prediction in Remote Sensing
+### 3. A Contact-Force-Informed Benchmark for Manipulation Relationship Detection in Cluttered Tabletop Scenes
 
-**Authors:** Jian Song, Hongruixuan Chen, Pengyu Dai, Yuzeng Chen, Yafei Ou, Weihao Xuan, Jiaqi Yang, Yiming Zhang
+**Authors:** Yucen Peng, Xibo Ke, Guanpeng Long, Weibang Bai
 
-**Published:** 2026-11-30
-
-**Venue:** arXiv
-
-**Found via:** arXiv
-
-**My Score:** 33
-
-**Venue importance score included:** 0
-
-**arXiv ID:** 2611.40887v1
-
-**Paper link:** http://arxiv.org/abs/2611.40887v1
-
-**PDF link:** https://arxiv.org/pdf/2611.40887v1
-
-**Abstract:**
-
-Dense prediction in very-high-resolution (VHR) optical remote sensing requires costly manual annotations. Synthetic worlds provide scalable supervision, yet indiscriminate 3D asset and rendering complexity is costly and does not alone guarantee transfer to real imagery. We introduce TellusLoom, a knowledge-driven framework that encodes domain knowledge as executable world rules--priors, conditional dependencies, and constraints--across five coupled dimensions of world design. Two independent generators, the asset-rich TellusLoom-Detailed (TL-D) and the lightweight, CPU-only TellusLoom-Mini (TL-M), generate imagery with aligned labels for land-cover mapping, height estimation, building change detection, and building instance segmentation, at approximately 9.7x and 382x the generation throughput of SynRS3D, respectively. Their equal mixture (TL-Mix) improves synthetic-only transfer over SynRS3D by 9.15 mIoU in land-cover mapping, reduces height mean absolute error (MAE) by 1.252 m, improves building-change F1 by 10.99 points, and reaches 37.11 mask AP for building instances; it also improves downstream performance when real training labels are scarce. Beyond a fixed dataset, the throughput of TL-M turns procedural generation into an extensible and controllable platform. Extensibility: when new object categories are requested, lightweight category cards generate supervision on demand within hours, without manual 3D modeling or real labels; specialists for 15 such categories exceed the per-category best training-free open-vocabulary method by 13.0 mean IoU on iSAID. Controllability: rule ablations and targeted interventions show how executable rules, texture strength, scene-composition coverage, and observation geometry shape transfer. Together, these findings favor preserving task-relevant world structure over indiscriminately scaling asset complexity. Code and datasets will be released.
-
-**Why this may be relevant:**
-
-It is directly related to remote sensing or Earth observation workflows.
-
----
-
-### 6. Towards True Multispectral Vision-Language Models for Earth Observation
-
-**Authors:** Filip Wolf, Blaž Rolih, Luka Čehovin Zajc
-
-**Published:** 2026-11-30
+**Published:** 2026-12-07
 
 **Venue:** arXiv
 
@@ -174,47 +86,15 @@ It is directly related to remote sensing or Earth observation workflows.
 
 **Venue importance score included:** 0
 
-**arXiv ID:** 2611.40970v1
+**arXiv ID:** 2612.10335v1
 
-**Paper link:** http://arxiv.org/abs/2611.40970v1
+**Paper link:** http://arxiv.org/abs/2612.10335v1
 
-**PDF link:** https://arxiv.org/pdf/2611.40970v1
-
-**Abstract:**
-
-Vision-language models (VLMs) are highly attractive for Earth Observation (EO), where labeled data are scarce and tasks are diverse, as they allow downstream tasks to be specified in natural language. However, general-purpose VLMs such as dino.txt operate only on RGB inputs, ignoring the rich spectral information captured by EO sensors. Moreover, we show that existing multispectral (MS) EO VLMs perform no better with MS than with RGB inputs alone. To address this, we propose LEO, a multispectral EO VLM. We first train an MS visual backbone aligned with DINOv3 during pretraining, so that its MS features can be interpreted by the frozen dino.txt text encoder without any image-text alignment. We then adapt only the vision-side class projection heads on MS image-text pairs, improving zero-shot classification while preserving dense capabilities. Optionally, a patch loss derived from land-cover maps adds dense guidance, yielding LEO$_\text{LC}$. On seven MS open-vocabulary semantic segmentation and zero-shot classification datasets, LEO outperforms the best competing method trained without auxiliary semantic guidance by 7.8 points and DOFA-CLIP, the best competing method trained with it, by 3.1 points, while gaining 5.2 points from MS over RGB inputs. LEO$_\text{LC}$ further extends this lead. Code and models will be released upon acceptance.
-
-**Why this may be relevant:**
-
-It may be useful for multimodal geospatial understanding using image-text models. It is directly related to remote sensing or Earth observation workflows.
-
----
-
-### 7. DALIO: Degeneracy-Aware, Efficient LiDAR-Inertial Odometry with Adaptive Multi-Resolution Mapping
-
-**Authors:** Haoda Zhu, Fangcheng Zhu, Yuhao Fang, Jiale Han, Yunfan Ren, Siqi Liang, Longji Yin, Jie Mei
-
-**Published:** 2026-11-30
-
-**Venue:** arXiv
-
-**Found via:** arXiv
-
-**My Score:** 27
-
-**Venue importance score included:** 0
-
-**DOI:** 10.1109/TMECH.2026.3743676
-
-**arXiv ID:** 2611.40511v1
-
-**Paper link:** http://arxiv.org/abs/2611.40511v1
-
-**PDF link:** https://arxiv.org/pdf/2611.40511v1
+**PDF link:** https://arxiv.org/pdf/2612.10335v1
 
 **Abstract:**
 
-This paper presents DALIO, a novel LiDAR-inertial odometry (LIO) framework that achieves robust localization across diverse environments while significantly reducing computational complexity. Embodying a ``Computation on Demand" philosophy, DALIO introduces a degeneracy-aware batch selection module that dynamically adjusts the number of points used for scan registration based on real-time assessments of environmental constraints. Additionally, DALIO incorporates a degeneracy suppression method that filters out the influence of measurements along poorly constrained directions, thereby preventing noise in degenerate modes from corrupting the state update and improving overall estimation stability. Furthermore, DALIO employs MultiMap, an adaptive multi-resolution mapping strategy that preserves essential raw point data while selectively refining map resolution, effectively reducing memory usage and enabling accurate localization in both large-scale and small-scale settings. Extensive evaluations on public datasets, multiple UAV platforms, and resource-constrained embedded systems show that DALIO maintains competitive localization accuracy while reducing runtime by up to 68% compared with FAST-LIO2 and preserving real-time performance across diverse hardware platforms.
+Safe object retrieval from dense tabletop clutter requires robots to reason not only about feasible grasps, but also about how removing one object may affect the stability of surrounding objects. Existing manipulation datasets mainly focus on object detection or grasp pose estimation, while providing limited supervision for physics-grounded manipulation relationships in cluttered scenes. Thus, we introduce ManipRelaD, a contact-force-informed benchmark comprising a dataset, a baseline method, and an evaluation protocol for manipulation relationship detection in cluttered tabletop environments. The constructed dataset contains 3,036 cluttered tabletop scenes, each with multi-view RGB-D observations, instance segmentation masks, 6D object poses, and a manipulation relationship graph (MRG) derived from inter-object contact force information in the simulator. The proposed geometry-aware MRG detection baseline method contains two stages. Stage-1 performs RGB-D object detection using DFormerV2-S and Deformable DETR, while Stage-2 uses the predicted bounding boxes to crop object point clouds, encodes them with PointNet++, and detects MRG edges by aggregating multi-level relation features from a geometry-aware Transformer. Based on the adopted evaluation protocol, the proposed baseline method achieves a detection mAP@0.5 of 90.00\% and an F1 score of 26.37\%, outperforming all other evaluated methods on these two metrics.
 
 **Why this may be relevant:**
 
@@ -222,41 +102,131 @@ It may be useful for LiDAR-based tree inventory, urban structure mapping, or 3D 
 
 ---
 
-### 8. Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory
+### 4. SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow
 
-**Authors:** Qinglong Zhang, Yun Liu, Yunjia Xi, Junru Lu, Lingfeng Qiao, Xinyi Dai, Qianwen Zhang, Haoyu Cao
+**Authors:** Hongcheng Gao, Yipeng Wei, Hongda Li, Xinyi Zhou, Jianwei Wen, Yi Li, Shuo Sun, Yu Lei
 
-**Published:** 2026-11-30
+**Published:** 2026-12-06
 
 **Venue:** arXiv
 
 **Found via:** arXiv
 
-**My Score:** 23
+**My Score:** 32
 
 **Venue importance score included:** 0
 
-**arXiv ID:** 2611.40926v1
+**arXiv ID:** 2612.09384v1
 
-**Paper link:** http://arxiv.org/abs/2611.40926v1
+**Paper link:** http://arxiv.org/abs/2612.09384v1
 
-**PDF link:** https://arxiv.org/pdf/2611.40926v1
+**PDF link:** https://arxiv.org/pdf/2612.09384v1
 
 **Abstract:**
 
-We introduce Youtu-VL 2.0, a native multimodal Mixture-of-Experts architecture, and pre-train Youtu-VL2.0-32B-A4B-Base on this design. Visual features from a Qwen3-VL vision transformer enter a shared autoregressive decoder that interleaves KDA and gated DSA layers at a 3:1 ratio. The backbone pairs fixed-size recurrent states with sparsely attended, latent-compressed key-value caches, and four-stream Gated Residual connections regulate information flow across depth. To balance cross-modal fusion with modality-specific specialization, a single token-level modality label coordinates three mechanisms. Specifically, MMoE partitions always-active shared experts by modality while preserving a common routed pool, modality-aware Quantile Balancing regulates routed capacity using independent text and vision bias states without auxiliary losses, and text-selective Engram provides lexical N-gram memory while zeroing lookup residuals at visual positions. We train the model on 15.2T tokens using a multi-stage curriculum that enforces exact per-step vision-language sample quotas per data-parallel rank, scaling to a 256K context window with square-root sample-length reweighting and a warm-up transition to sparse DSA. A co-designed training stack fuses routing, shared-expert packing, and node-local memory lookups, complemented by continuous telemetry and event-triggered loss-spike attribution. Across standard text protocols, continuation-based multimodal benchmarks, and 256K long-context evaluations, Youtu-VL2.0-32B-A4B-Base achieves strong performance.
+Large language models (LLMs) are adept at generating general-purpose code but struggle in semiconductor engineering, where programs must follow the interfaces and conventions of specific industrial software, and such code is scarce in general training data. We present SiliconCoder, a 27B code LLM for semiconductor engineering that improves domain coding ability through a knowledge-tree-driven data flywheel and two-stage training. The flywheel maps industrial workflow stages to software packages and organizes each package's functions into a knowledge tree. Model performance on held-out tree-anchored tasks identifies evolving knowledge and capability gaps, guiding multiple rounds of targeted data collection and synthesis of automatically verifiable coding tasks with ground-truth answers. We first distill verified teacher responses, then train on the model's own verified responses once distillation gains plateau. When all samples for a task fail verification, its ground-truth answer guides error diagnosis and repair, yielding verified repair trajectories for training. Across 10 coding benchmarks spanning register-transfer-level (RTL) design, VHDL, Python hardware description languages (HDLs), SPICE netlists, and design-rule scripting, SiliconCoder scores higher than its base model on every benchmark, averaging 70.93% versus 52.47% while generating 37.2% fewer output tokens on average. With about 100$\times$ fewer parameters, it performs on par with its 2.8T-parameter distillation teacher Kimi K3 and beats it on five benchmarks, and outperforms Gemini 3.0 Flash and Claude Sonnet 5.0.
 
 **Why this may be relevant:**
 
-It matched the geospatial machine learning search criteria and may be worth screening.
+It connects to the use of LLMs for spatial reasoning, urban planning, or geospatial analysis. It connects to urban tree detection, canopy mapping, or vegetation analysis.
 
 ---
 
-### 9. SPMR: Bridging Set Prediction and Multi-Positive Recognition for Fine-Grained Object Detection in Remote Sensing Images
+### 5. GeoScaleSeg: Scale-Consistent Instruction-Driven Segmentation for Remote Sensing
 
-**Authors:** Wentao Li, Danpei Zhao, Bo Yuan, Tian Li, Zhenwei Shi
+**Authors:** Dongchen Si, Di Wang, Mingzhen Xu, Erzhong Gao, Jing Zhang, Bo Du
 
-**Published:** 2026-11-30
+**Published:** 2026-12-06
+
+**Venue:** arXiv
+
+**Found via:** arXiv
+
+**My Score:** 22
+
+**Venue importance score included:** 0
+
+**arXiv ID:** 2612.09637v1
+
+**Paper link:** http://arxiv.org/abs/2612.09637v1
+
+**PDF link:** https://arxiv.org/pdf/2612.09637v1
+
+**Abstract:**
+
+Remote sensing (RS) imagery exhibits wide-ranging ground sampling distances (GSDs), leading to drastic differences in object scales and spatial details. However, existing instruction-driven segmentation models largely overlook GSD variations, limiting their cross-resolution localization and boundary delineation capabilities. To bridge this gap, we introduce GeoScaleSeg-1M, the first million-scale multi-GSD instruction segmentation dataset curated via an automated mask-filtering and reasoning-guided generation pipeline. Spanning GSDs from 0.05m to 153m, GeoScaleSeg-1M contains 768K images, 50 categories, 2.24M mask instances, and 1M image-mask-instruction triplets, alongside GeoScaleSeg-Bench for holistic cross-scale evaluation. Furthermore, we propose GeoScaleSeg, a scale-aware vision-language model employing a dual-branch teacher-student training paradigm with single-branch inference. To align cross-scale representations, GeoScaleSeg incorporates Hierarchical Region-Balanced Spatial Consistency (HRSC) to stabilize macro-level backbone features for small and multi-scale targets, and Semantic-Conditioned Affinity Distillation (SCAD) to preserve micro-level boundary structures within the pixel decoder. Extensive experiments show that GeoScaleSeg achieves state-of-the-art performance on GeoScaleSeg-Bench and demonstrates strong zero-shot and multi-task generalization. Codes will be available at https://github.com/Dongtcs/GeoScaleSeg.
+
+**Why this may be relevant:**
+
+It is directly related to remote sensing or Earth observation workflows. It may help with cross-city, cross-region, or cross-sensor generalization.
+
+---
+
+### 6. AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure
+
+**Authors:** Guang, Yuan, Qisheng, Yang
+
+**Published:** 2026-12-07
+
+**Venue:** arXiv
+
+**Found via:** arXiv
+
+**My Score:** 21
+
+**Venue importance score included:** 0
+
+**arXiv ID:** 2612.10291v1
+
+**Paper link:** http://arxiv.org/abs/2612.10291v1
+
+**PDF link:** https://arxiv.org/pdf/2612.10291v1
+
+**Abstract:**
+
+Investment in AI serving infrastructure is justified by two outcomes: the productivity generative AI adds to the economy and the return the infrastructure earns. Both depend on the token price, which over time must at least cover the cost of producing a token. We model that cost for large language model inference. Our cross-layer analytical model expresses the architecture, system, and hardware layers in one set of step-time, throughput, and cost equations, and derives cost per token from annuitized capital, operating expense, and utilization. Built from DeepSeek's published data, it reproduces the throughput per GPU and cost per token of the DeepSeek-V3/R1 production deployment within about 7%. Against fourteen results from ten other papers, it closely reproduces the KV-quantization, MLA throughput, and CXL latency results and deviates more where a gain depends on the paper's own baseline. On this GPU baseline, we add an optical processing unit (OPU), a Compute Express Link (CXL) memory pool, and processing-near-memory (PNM), and sweep their design parameters and the cost inputs. Three findings emerge. First, cost per token is capital-intensive and falls mainly through fuller use of installed capacity: utilization, GPU price, and service life matter as much as most hardware levers, and the largest savings come from concurrency, prefix caching, and sizing prefill to demand. Second, each extension is cost-effective only where it relieves the binding term, which the workload's context length and concurrency determine: the OPU on prefill compute, the CXL memory pool on prefix-cache capacity, and PNM on decode bandwidth when decode reads selected KV pages from the pool. Third, each saving holds only up to a device threshold: the OPU's circuit efficiency, the pool's memory price, and the memory bandwidth available to the PNM processor.
+
+**Why this may be relevant:**
+
+It connects to the use of LLMs for spatial reasoning, urban planning, or geospatial analysis. It is related to urban planning, infrastructure, or built-environment analysis.
+
+---
+
+### 7. Fly Parcels to Remove Truck Stops: Designing Urban Drone Delivery
+
+**Authors:** Qi Liu, Jue Zhou, Dingshan Sun, Yiming Bie, Wanjing Ma
+
+**Published:** 2026-12-06
+
+**Venue:** arXiv
+
+**Found via:** arXiv
+
+**My Score:** 19
+
+**Venue importance score included:** 0
+
+**arXiv ID:** 2612.09382v1
+
+**Paper link:** http://arxiv.org/abs/2612.09382v1
+
+**PDF link:** https://arxiv.org/pdf/2612.09382v1
+
+**Abstract:**
+
+Drone delivery offers an additional option for urban logistics, but its economic value depends on which truck deliveries it replaces and how the hub network is designed. We develop a continuous-approximation model that jointly selects hub density and service radii to minimize total truck--drone delivery cost. The model yields the principle \emph{fly parcels to remove truck stops}: addresses whose parcels can all be delivered by drone receive at least as much coverage as those that still require trucks, and their service radius does not increase with the number of flights needed to eliminate the stop. An inverse parcel-count rule characterizes the optimal radii; a simpler two-radius rule retains the distinction between addresses whose truck visits can and cannot be eliminated. Under stated conditions, the optimal hub density brings the longest radius to the edge of each hub's modeled service area, while other address classes remain selectively served. We reveals a ``cherry-picking'' effect: an increasing share of drone-delivered parcels goes to clearable addresses with fewer parcels. This greater selectivity can reduce total delivery cost while supporting lower hub density and larger service areas. Tests combine synthetic routing, Amazon delivery-route replays, and simulations on six cities' street networks. On 3,052 Amazon routes, with truck labor at 45~USD/h, eight drones per operator, and hubs costing 50~USD/day, the inverse and two-radius rules save 2.35\% and 2.01\% of total truck-only cost, respectively, compared with 0.31\% for a common service radius. Serving all eligible parcels by drone increases cost by 5.47\%. Keeping service radii fixed at values planned from historical delivery data achieves nearly the same cost savings as re-optimizing them each day. The rules therefore support both hub-network planning and daily decisions about which parcels to deliver by drone.
+
+**Why this may be relevant:**
+
+It connects to urban tree detection, canopy mapping, or vegetation analysis.
+
+---
+
+### 8. GeoCRC: Regionally Risk-controlled Spatial Decision Making for Disaster Management
+
+**Authors:** Xiayin Lou, Ying Jin, Peng Luo
+
+**Published:** 2026-12-04
 
 **Venue:** arXiv
 
@@ -266,51 +236,79 @@ It matched the geospatial machine learning search criteria and may be worth scre
 
 **Venue importance score included:** 0
 
-**DOI:** 10.1109/TGRS.2026.3743901
+**arXiv ID:** 2612.08360v1
 
-**arXiv ID:** 2611.41003v1
+**Paper link:** http://arxiv.org/abs/2612.08360v1
 
-**Paper link:** http://arxiv.org/abs/2611.41003v1
-
-**PDF link:** https://arxiv.org/pdf/2611.41003v1
+**PDF link:** https://arxiv.org/pdf/2612.08360v1
 
 **Abstract:**
 
-Fine-grained object detection (FGOD) in remote sensing requires accurate localization and fine-grained recognition under subtle visual differences. Current query-based detectors enable NMS-free inference through one-to-one set prediction, but their sparse positive supervision makes fine-grained recognition difficult. To mitigate this limitation, we propose SPMR, a framework that combines set prediction with multi-positive recognition for remote sensing FGOD. SPMR separates class-agnostic proposal generation from fine-grained recognition and applies different supervision to the two stages. The Sparse Oriented Proposal Network (SOPN) generates sparse class-agnostic oriented proposals and estimates their objectness under one-to-one set supervision. The Query-Aware Refinement Head (QARH) then performs proposal-level fine-grained recognition with quality-aware multi-positive supervision. During inference, Dual-Stage Consensus Scoring (DSCS) fuses the objectness score from SOPN with the fine-grained class score from QARH to produce final predictions without NMS. Experiments on MAR20, ShipRSImageNet, and FAIR1M show that SPMR outperforms representative NMS-free oriented detectors and remains competitive with strong two-stage FGOD methods. Specifically, SPMR obtains 85.82 AP on MAR20, 75.40 AP on ShipRSImageNet, and 52.12 AP on FAIR1M-v2.0. Code is available at: https://github.com/AIRVIC-Lab/SPMR.
+Disaster management relies on high-stakes decisions, such as when to warn, where to send crews and what to inspect first. GeoAI models increasingly inform these decisions, but their predictions remain uncertain, and this uncertainty varies across space. Decisions taken from them can fail, and accuracy alone does not show how often or where. We propose geospatial conformal risk control (GeoCRC), a model-agnostic framework that keeps the risk of such decisions, their expected loss, within a tolerance set by decision makers, in each region. From each region's past events, GeoCRC chooses the least cautious setting that meets the tolerance, reports its cost and defers to experts where they are too few. We illustrate GeoCRC with flood alerts, wildfire flags and post-earthquake intensity estimates in North America. One calibration for the whole territory met its tolerance on average but left whole regions exposed. In the worst regions, 69% of floods went unwarned, 36% of large fires unflagged and 32% of felt-report places underestimated. GeoCRC left no region significantly above its tolerance and, at equal protection of the worst region, needed fewer flood alert days (18 instead of 71 per basin-year). Imperfect GeoAI models can support trustworthy decisions, a step towards decision-centred GeoAI.
 
 **Why this may be relevant:**
 
-It is directly related to remote sensing or Earth observation workflows.
+It matched the geospatial machine learning search criteria and may be worth screening.
 
 ---
 
-### 10. ELite++: Efficient Lifelong LiDAR Mapping via Window-Based Registration and Voxel Ratio Maps
+### 9. Pinpointing Targets Beyond Line of Sight: Zero-Shot Wi-Fi Grounding for VLM Navigation
 
-**Authors:** Geonhui Lee, Hyeonjae Gil, Ayoung Kim, Minwoo Jung
+**Authors:** Lihao Wang, Jienan Chen, Yunze Xiao, Zihan Wang, Tianmin Shu, Renjie Zhao
 
-**Published:** 2026-11-30
+**Published:** 2026-12-06
 
 **Venue:** arXiv
 
 **Found via:** arXiv
 
-**My Score:** 15
+**My Score:** 17
 
 **Venue importance score included:** 0
 
-**arXiv ID:** 2611.40365v1
+**arXiv ID:** 2612.09771v1
 
-**Paper link:** http://arxiv.org/abs/2611.40365v1
+**Paper link:** http://arxiv.org/abs/2612.09771v1
 
-**PDF link:** https://arxiv.org/pdf/2611.40365v1
+**PDF link:** https://arxiv.org/pdf/2612.09771v1
 
 **Abstract:**
 
-Long-term LiDAR mapping requires clean and consistent static maps across repeated sessions in dynamic environments. Existing lifelong mapping pipelines combine session alignment, dynamic filtering, and map update, but repeated dense point-wise updates and candidate-dependent alignment can limit scalability. To tackle these issues, we present ELite++, an efficient extension of ELite that combines automatic window-based registration, aligned-session dynamic object removal, and compact Voxel Ratio Map integration. ELite++ removes transient objects while preserving static structures through hit-exposure voxel stability, local ground protection, and structure-aware refinement. Experiments on diverse LiDAR datasets show improved dynamic object removal over existing DOR methods, preserved multi-session alignment quality, and runtime reduced to 11% of the original pipeline.
+Robots that search for an object with a camera can explore where it is likely to be, but they find the target only once it comes into view and cannot tell it from other objects of its kind. Many target devices already emit wireless signals (such as Wi-Fi and BLE), which pass through walls and could tell the robot where to search and which object is the target. However, existing wireless navigation methods rely on policies trained in simulation, which face a sim-to-real gap, are tied to one kind of robot and its sensors, and stop near the signal's source without identifying the target. Zero-shot navigation with pre-trained vision-language models (VLMs) needs no such training and recognizes the objects in view, but a VLM is not trained to understand wireless signals. We propose WiLingo-Nav, which lets a VLM use them zero-shot by grounding Wi-Fi for the model in space, in language and in action. The robot's belief about the device's position, which can lie beyond the space it has explored, is registered in one frame with what its camera has observed. The model is told in words how far this belief can be trusted, and it acts through tools that a planner executes, including active Wi-Fi tools that measure or verify a position. On 1009 tasks in simulated homes, adding Wi-Fi raises the rate at which the same VLM reaches and identifies the target from 16.4% to 55.7%, and it reaches the target in 64.2% of the tasks, against 50.2% for a trained Wi-Fi policy. WiLingo-Nav also succeeds in four trials on a real TurtleBot 4.
 
 **Why this may be relevant:**
 
-It may be useful for LiDAR-based tree inventory, urban structure mapping, or 3D geospatial analysis.
+It may be useful for multimodal geospatial understanding using image-text models.
+
+---
+
+### 10. MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving
+
+**Authors:** Weiqi Xu, Weiwei Chen, Xunhao Lai, Linxuan Li, Jize Guo, Simin Xiong, Yusen Zhang, Jiaqi Zhuang
+
+**Published:** 2026-12-06
+
+**Venue:** arXiv
+
+**Found via:** arXiv
+
+**My Score:** 17
+
+**Venue importance score included:** 0
+
+**arXiv ID:** 2612.09588v1
+
+**Paper link:** http://arxiv.org/abs/2612.09588v1
+
+**PDF link:** https://arxiv.org/pdf/2612.09588v1
+
+**Abstract:**
+
+Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM and costly host DRAM. Offloading cold KV to a disaggregated SSD pool offers scalable, low-cost capacity, but incurs long cross-node read latency. As existing sparse-attention offloading systems treat the model as a black box, they lose the opportunity to hide this latency behind inference computation. We present MFlashKV, a model-storage co-design for serving sparse attention from an HBM-SSD hierarchy, saving the cost of additional host DRAM. Its key insight is to make KV selection timing a model design choice. Specifically, a trained 2-layer lookahead produces the actual selections that attention consumes, eliminating prediction-induced corrections and creating separate windows for selection and fetching. Learned index compression and a shared, page-aligned KV representation reduce the work within these windows: the index stays in HBM, and each missing KV block requires one 4 KiB SSD read. To bound misses per window, a cache planner shares one exact-LRU HBM pool per GPU across layers and requests and warms it from prefill selections. A GPU-driven transport then batches asynchronous accesses for the remaining misses to local and remote SSDs without per-I/O CPU work at either endpoint. We apply MFlashKV to the 3T-parameter-class production model MiniMax-M4. MFlashKV preserves model accuracy and achieves HBM-level throughput while storing KV on SSDs. Compared with Janus, the state-of-the-art speculative prefetching system, MFlashKV delivers $1.5\text{--}1.8\times$ the output throughput and reduces latency per output token by 48-52%.
+
+**Why this may be relevant:**
+
+It connects to the use of LLMs for spatial reasoning, urban planning, or geospatial analysis. It is related to urban planning, infrastructure, or built-environment analysis.
 
 ---
 
